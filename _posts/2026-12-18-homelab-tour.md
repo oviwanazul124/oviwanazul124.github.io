@@ -30,10 +30,11 @@ This is where almost all of my Services are running:
 
 Later we encounter the RasbperryPi where it lives the critical services:
 
-| Components | Details       |
-|------------|---------------|
-| Machine    |               |
-| Storage    | MicroSD 256GB |
+| Components | Details                                     |
+|------------|---------------------------------------------|
+| Machine    | Raspberry Pi 4 Model B                      |
+| Storage    | MicroSD 256GB                               |
+| RAM        | 4 GB                                        |
 
 ## Architecture
 
