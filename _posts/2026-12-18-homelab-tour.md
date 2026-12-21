@@ -117,7 +117,7 @@ After the last time I burnt the SSD because of a Docker fail, I started to take 
 
 It comes with a simple dashboard that you can check almost everything, I really like it but you may have to learn what really means all of the parameters itself.
 
-> Want more info about it?. You could check his GitHub Repo, for more info.
+> Want more info about it?. You could check his GitHub Repo for more info.
 > [Click Here!](https://github.com/AnalogJ/scrutiny)
 {: .prompt-info}
 
@@ -128,7 +128,7 @@ _Homarr web page_
 
 Homarr is as it names shows as homepage for all of my service, in there I can find a carrousel of my photos with friends or family, the RSS for the webpages I tipically read, and also direct links to almost all of the services I'm running. It is a nice addition, and it has more complexity as it seem from my configured state.
 
-> Want more info about it?. You could check his webpage, for more info.
+> Want more info about it?. You could check his webpage for more info.
 > [Click Here!](https://homarr.dev/)
 {: .prompt-info}
 
@@ -141,7 +141,7 @@ Then we have OpenWebUI, I use it mostly to interact with the AI that I have on m
 
 I tend to use the memory banks, to upload my markdown notes of my college or school, to explain it to me or prepare test (Although you should also check the recommended material!).
 
-> Want more info about it?. You could check his GitHub, for more info.
+> Want more info about it?. You could check his GitHub for more info.
 > [Click Here!](https://github.com/open-webui/open-webui)
 {: .prompt-info}
 
@@ -152,7 +152,7 @@ _FlareSolverr GitHub_
 
 Now Flaresolverr, this wouldn't give you too much funcionality for you, but maybe for some of the other docker you use!. It is oriented to response correctly to the cloudflare challenges and other challenges you encounter on the web (The ones that end up as "¿Are you a bot?"). It is a good adition if you have app that are going to be accessing website that uses it.
 
-> Want more info about it?. You could check his GitHub, for more info.
+> Want more info about it?. You could check his GitHub for more info.
 > [Click Here!](https://github.com/FlareSolverr/FlareSolverr)
 {: .prompt-info}
 
@@ -162,6 +162,58 @@ Now Flaresolverr, this wouldn't give you too much funcionality for you, but mayb
 
 Then we have Komga and Komf, they work together, Komga is the solution I found for my ebook problems, work great on my ebook hardware and I can do page streaming (So I don't have to install anything locally on the device). In the other hand Komf, is the one in charge of managing the metada of the ebooks and check if there is something that is missing
 
-> Want more info about it?. You could check his webpage, for more info.
+> Want more info about it?. You could check his webpage for more info.
 > [Click Here!](https://komga.org/)
+{: .prompt-info}
+
+### Navidrome
+
+![Navidrome Page](/assets/homelab-tour/navidrome-page.png)
+
+We also have Navidrome, navidrome is an Open Source alternative for your music library that works on the browser (but you can use also clients, I use Aonsoku for PC and Synfonium on phone). It's really good if you have music that for example isn't available in all streaming websites, as it in my case.
+
+> Want more info about it?. You could check his webpage for more info.
+> [Click Here!](https://www.navidrome.org/)
+{: .prompt-info}
+
+### Jellyfin
+
+![Jellyfin Page](/assets/homelab-tour/jellyfin-page.png)
+
+I also use Jellyfin and his V.2.0.0 beta desktop app, I use it almost all the time on my old TV, even so that I ended up configuring another server for my family. It's a great application to have your media, and for me I don't any bad things to tell for the moment
+
+> Want more info about it?. You could check his webpage for more info.
+> [Click Here!](https://jellyfin.org/)
+{: .prompt-info}
+
+### UptimeKuma
+
+![UptimeKuma Page](/assets/homelab-tour/uptimekuma-page.png)
+
+I use UptimeKuma mostly to notify me when some of my services goes down even though some of them send me messages for when they have some config problems, UptimeKuma works great for detecting when the system itself goes down, I check the WiFi Connection, the WireGuard VPN and more, it is great addition in my opinion if you start to have more services and you always want it 24/7.
+
+> Want more info about it?. You could check his webpage for more info.
+> [Click Here!](https://uptimekuma.co/)
+{: .prompt-info}
+
+### WireGuard
+
+![WireGuard](/assets/homelab-tour/wireguard-page.png)
+
+> Want more info about it?. You could check his page for more info.
+> [Click Here!](https://www.wireguard.com/)
+{: .prompt-info}
+
+Who wouldn't want to connect to his homelab everywhere?. That's why it here, WireGuard comes handy as for example I'm on college or other place and some server goes down, I can rapidly connect to my home network and solve it even before I go home, for me it came with some debugging but when you really set it up correctly is 100% worth it believe me.
+
+### PiHole + Unbound
+
+Pi-hole is a network-wide ad blocking it works great, on blocking not only the ads itself but also almost any tracker. As for example my phone is almost on the top always because of the tracker of the developer. If you really care for the privacy, I recommend you using it.
+
+I also use it with Unbound, it is a recursive DNS (If you don't know it thinking it as someone that ask. This url what IP have?), I quite like to have my own recursive DNS configured, as I really care for privacy and also a bit more independent on the all global network itself, at the moment I didn't have any problem, even on on-line games.
+
+![PiHole](/assets/homelab-tour/pi-hole-page.png)
+
+> Want more info about it?. You could check his page for more info,
+> [Click Here!](https://pi-hole.net/)
 {: .prompt-info}
